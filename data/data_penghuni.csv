@@ -1,0 +1,61 @@
+ID,Nama,Status,Sumber Dana,Tipe Kamar,Lama Tinggal,Asal Daerah,Status Pembayaran
+P01,Hendra,Mahasiswa,Orang Tua,Standar,6-12 bulan,Luar Manado (Sulut),Tepat Waktu
+P02,Della,Pekerja,Sendiri,Standar,> 12 bulan,Luar Sulut,Tepat Waktu
+P03,Lia,Pekerja,Sendiri,Standar,> 12 bulan,Luar Manado (Sulut),Tepat Waktu
+P04,Steven,Pekerja,Sendiri,AC,6-12 bulan,Manado,Tepat Waktu
+P05,Cindy,Mahasiswa,Orang Tua,AC,< 6 bulan,Luar Manado (Sulut),Terlambat
+P06,Indah,Mahasiswa,Sendiri,Standar,< 6 bulan,Luar Manado (Sulut),Tepat Waktu
+P07,Jeremy,Mahasiswa,Orang Tua,AC,> 12 bulan,Manado,Terlambat
+P08,Andre,Mahasiswa,Orang Tua,Standar,< 6 bulan,Luar Sulut,Terlambat
+P09,Gita,Mahasiswa,Sendiri,AC,6-12 bulan,Luar Manado (Sulut),Terlambat
+P10,Siska,Pekerja,Sendiri,AC,6-12 bulan,Luar Sulut,Tepat Waktu
+P11,Ilham,Pekerja,Sendiri,Standar,> 12 bulan,Luar Sulut,Tepat Waktu
+P12,Gabriel,Mahasiswa,Sendiri,Standar,6-12 bulan,Luar Manado (Sulut),Tepat Waktu
+P13,Rizky,Mahasiswa,Orang Tua,AC,> 12 bulan,Luar Manado (Sulut),Tepat Waktu
+P14,Nadia,Mahasiswa,Orang Tua,AC,6-12 bulan,Luar Manado (Sulut),Tepat Waktu
+P15,Meilan,Mahasiswa,Orang Tua,AC,< 6 bulan,Luar Manado (Sulut),Tepat Waktu
+P16,Tasya,Mahasiswa,Orang Tua,AC,6-12 bulan,Luar Manado (Sulut),Terlambat
+P17,Ayu,Mahasiswa,Orang Tua,AC,> 12 bulan,Manado,Tepat Waktu
+P18,Sarah,Mahasiswa,Sendiri,Standar,6-12 bulan,Luar Manado (Sulut),Tepat Waktu
+P19,Christian,Mahasiswa,Orang Tua,AC,> 12 bulan,Luar Manado (Sulut),Terlambat
+P20,Putri,Mahasiswa,Orang Tua,Standar,6-12 bulan,Luar Sulut,Tepat Waktu
+P21,Jessica,Mahasiswa,Sendiri,Standar,> 12 bulan,Luar Manado (Sulut),Tepat Waktu
+P22,Angel,Mahasiswa,Orang Tua,Standar,6-12 bulan,Luar Sulut,Tepat Waktu
+P23,Daniel,Mahasiswa,Orang Tua,Standar,> 12 bulan,Luar Manado (Sulut),Tepat Waktu
+P24,Rafael,Mahasiswa,Sendiri,AC,6-12 bulan,Luar Manado (Sulut),Tepat Waktu
+P25,Grace,Mahasiswa,Orang Tua,AC,< 6 bulan,Manado,Terlambat
+P26,Farel,Pekerja,Sendiri,AC,> 12 bulan,Luar Sulut,Tepat Waktu
+P27,Nurul,Mahasiswa,Sendiri,AC,> 12 bulan,Luar Manado (Sulut),Tepat Waktu
+P28,Yosua,Mahasiswa,Orang Tua,AC,< 6 bulan,Luar Sulut,Terlambat
+P29,Kevin,Pekerja,Sendiri,Standar,6-12 bulan,Luar Manado (Sulut),Tepat Waktu
+P30,Rio,Mahasiswa,Orang Tua,AC,< 6 bulan,Luar Manado (Sulut),Terlambat
+P31,Dimas,Mahasiswa,Beasiswa,Standar,6-12 bulan,Manado,Tepat Waktu
+P32,Reza,Mahasiswa,Sendiri,Standar,6-12 bulan,Manado,Tepat Waktu
+P33,Olivia,Pekerja,Sendiri,Standar,< 6 bulan,Manado,Tepat Waktu
+P34,Febby,Pekerja,Sendiri,Standar,< 6 bulan,Luar Manado (Sulut),Tepat Waktu
+P35,Vivian,Mahasiswa,Sendiri,Standar,6-12 bulan,Luar Manado (Sulut),Tepat Waktu
+P36,Mega,Mahasiswa,Orang Tua,Standar,< 6 bulan,Luar Sulut,Terlambat
+P37,Fikri,Mahasiswa,Orang Tua,Standar,> 12 bulan,Manado,Tepat Waktu
+P38,Marcel,Mahasiswa,Orang Tua,AC,6-12 bulan,Luar Manado (Sulut),Tepat Waktu
+P39,Brian,Mahasiswa,Orang Tua,AC,6-12 bulan,Manado,Tepat Waktu
+P40,Aldo,Mahasiswa,Orang Tua,Standar,> 12 bulan,Manado,Tepat Waktu
+P41,Sarah P.,Mahasiswa,Sendiri,AC,> 12 bulan,Luar Sulut,Tepat Waktu
+P42,Siska S.,Mahasiswa,Orang Tua,AC,> 12 bulan,Luar Manado (Sulut),Tepat Waktu
+P43,Angel M.,Mahasiswa,Orang Tua,Standar,> 12 bulan,Manado,Tepat Waktu
+P44,Steven K.,Pekerja,Sendiri,Standar,6-12 bulan,Manado,Tepat Waktu
+P45,Cindy T.,Mahasiswa,Beasiswa,AC,< 6 bulan,Luar Manado (Sulut),Terlambat
+P46,Rizky P.,Pekerja,Sendiri,AC,> 12 bulan,Manado,Tepat Waktu
+P47,Rio S.,Mahasiswa,Sendiri,Standar,6-12 bulan,Manado,Tepat Waktu
+P48,Gita M.,Mahasiswa,Orang Tua,Standar,> 12 bulan,Luar Sulut,Terlambat
+P49,Vivian K.,Mahasiswa,Sendiri,Standar,< 6 bulan,Luar Sulut,Tepat Waktu
+P50,Lia T.,Pekerja,Sendiri,AC,> 12 bulan,Manado,Tepat Waktu
+P51,Nurul P.,Pekerja,Sendiri,Standar,< 6 bulan,Luar Manado (Sulut),Tepat Waktu
+P52,Grace S.,Mahasiswa,Orang Tua,Standar,< 6 bulan,Manado,Terlambat
+P53,Reza M.,Mahasiswa,Sendiri,AC,6-12 bulan,Luar Manado (Sulut),Tepat Waktu
+P54,Ayu K.,Mahasiswa,Orang Tua,Standar,6-12 bulan,Luar Manado (Sulut),Tepat Waktu
+P55,Putri T.,Mahasiswa,Sendiri,Standar,6-12 bulan,Luar Manado (Sulut),Tepat Waktu
+P56,Dimas P.,Mahasiswa,Orang Tua,AC,< 6 bulan,Luar Manado (Sulut),Tepat Waktu
+P57,Febby S.,Mahasiswa,Orang Tua,AC,> 12 bulan,Luar Manado (Sulut),Tepat Waktu
+P58,Rafael M.,Mahasiswa,Orang Tua,AC,< 6 bulan,Manado,Terlambat
+P59,Christian K.,Pekerja,Sendiri,AC,> 12 bulan,Luar Manado (Sulut),Tepat Waktu
+P60,Marcel T.,Pekerja,Sendiri,AC,< 6 bulan,Luar Manado (Sulut),Tepat Waktu
