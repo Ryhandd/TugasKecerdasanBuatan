@@ -6,6 +6,7 @@ Sistem Pendukung Keputusan untuk mitra **Maverick Kost** (dekat Politeknik Neger
 |---|---|---|
 | Seleksi Calon Penghuni | SAW (Simple Additive Weighting) | Merangking calon penghuni saat peminat lebih banyak dari kamar kosong |
 | Prediksi Pembayaran | Naive Bayes (kategorikal, Laplace smoothing) | Memprediksi penghuni cenderung **Tepat Waktu** / **Terlambat** bayar |
+| Pohon Keputusan | C4.5 (entropy, gain, split info, gain ratio) | Membangun pohon keputusan dan aturan IF-THEN status pembayaran, lalu dibandingkan akurasinya dengan Naive Bayes |
 
 Data yang dipakai adalah data dummy yang mendekati kondisi nyata di mitra (`data/`).
 
@@ -19,9 +20,11 @@ Data yang dipakai adalah data dummy yang mendekati kondisi nyata di mitra (`data
 | C4 | Jumlah Penghuni Kamar | Cost | 10% |
 | C5 | Kelengkapan Dokumen (1-5) | Benefit | 15% |
 
-## Atribut Naive Bayes
+## Atribut Naive Bayes dan C4.5
 
 Status, Sumber Dana, Tipe Kamar, Lama Tinggal, Asal Daerah → label **Status Pembayaran**.
+
+Pada C4.5, atribut dipilih berdasarkan **Gain Ratio** (bisa diganti ke **Gain** di menu Pengaturan pohon). Kedalaman maksimum dan minimal data untuk dipecah juga bisa diatur.
 
 ## Cara Menjalankan
 
@@ -44,6 +47,7 @@ Status, Sumber Dana, Tipe Kamar, Lama Tinggal, Asal Daerah → label **Status Pe
   - *Prediksi Penghuni Baru*: pilih atribut lalu klik **Prediksi**; langkah perhitungan ditampilkan.
   - *Model*: tabel prior dan likelihood.
   - *Evaluasi Akurasi*: akurasi dan confusion matrix dari pembagian data latih/uji.
+- **Pohon Keputusan (C4.5)**: lihat pohon dan aturan IF-THEN, tabel perhitungan entropy/gain/gain ratio setiap node, prediksi penghuni baru beserta jalur keputusannya, serta evaluasi dan perbandingan akurasi dengan Naive Bayes.
 - **Kelola Data**: tambah, ubah, atau hapus data, lalu unduh CSV.
 
 ## Deploy Online (opsional, untuk link software di laporan)
